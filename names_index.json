@@ -9671,32 +9671,11 @@
 "drupal_id": 11176
 }
 ],
-"ndiak": [
-{
-"id": "athlete_11178",
-"nom": "Ndiak",
-"drupal_id": 11178
-}
-],
 "adouna": [
 {
 "id": "athlete_11179",
 "nom": "Adouna",
 "drupal_id": 11179
-}
-],
-"khadafi bou pikine": [
-{
-"id": "athlete_11183",
-"nom": "Khadafi Bou Pikine",
-"drupal_id": 11183
-}
-],
-"khadafiboupikine": [
-{
-"id": "athlete_11183",
-"nom": "Khadafi Bou Pikine",
-"drupal_id": 11183
 }
 ],
 "ndiol geant": [
@@ -9734,13 +9713,6 @@
 "drupal_id": 11189
 }
 ],
-"sora": [
-{
-"id": "athlete_11191",
-"nom": "Sora",
-"drupal_id": 11191
-}
-],
 "bebe dialy": [
 {
 "id": "athlete_11196",
@@ -9753,41 +9725,6 @@
 "id": "athlete_11196",
 "nom": "Bébé Dialy",
 "drupal_id": 11196
-}
-],
-"johnabi": [
-{
-"id": "athlete_11197",
-"nom": "Johnabi",
-"drupal_id": 11197
-}
-],
-"bou niaw": [
-{
-"id": "athlete_11199",
-"nom": "Bou Niaw",
-"drupal_id": 11199
-}
-],
-"bouniaw": [
-{
-"id": "athlete_11199",
-"nom": "Bou Niaw",
-"drupal_id": 11199
-}
-],
-"mbengue mor": [
-{
-"id": "athlete_11219",
-"nom": "Mbengue Mor",
-"drupal_id": 11219
-}
-],
-"mbenguemor": [
-{
-"id": "athlete_11219",
-"nom": "Mbengue Mor",
-"drupal_id": 11219
 }
 ],
 "maguette seck": [
@@ -33966,6 +33903,41 @@
 "id": "athlete_22405",
 "nom": "Nguel Dione 2",
 "drupal_id": 22405
+}
+],
+"zam": [
+{
+"id": "athlete_22407",
+"nom": "Zam",
+"drupal_id": 22407
+}
+],
+"ondiga": [
+{
+"id": "athlete_22411",
+"nom": "Ondiga",
+"drupal_id": 22411
+}
+],
+"modou anta junior": [
+{
+"id": "athlete_22415",
+"nom": "Modou Anta Junior",
+"drupal_id": 22415
+}
+],
+"modouantajunior": [
+{
+"id": "athlete_22415",
+"nom": "Modou Anta Junior",
+"drupal_id": 22415
+}
+],
+"khewel": [
+{
+"id": "athlete_22417",
+"nom": "Khewel",
+"drupal_id": 22417
 }
 ]
 }
