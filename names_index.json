@@ -4003,6 +4003,20 @@
 "drupal_id": 7815
 }
 ],
+"teck sock": [
+{
+"id": "athlete_7817",
+"nom": "Teck Sock",
+"drupal_id": 7817
+}
+],
+"tecksock": [
+{
+"id": "athlete_7817",
+"nom": "Teck Sock",
+"drupal_id": 7817
+}
+],
 "boy seye 2": [
 {
 "id": "athlete_7818",
@@ -16788,20 +16802,6 @@
 "id": "athlete_14501",
 "nom": "Jo",
 "drupal_id": 14501
-}
-],
-"tekk choc": [
-{
-"id": "athlete_14507",
-"nom": "Tekk Choc",
-"drupal_id": 14507
-}
-],
-"tekkchoc": [
-{
-"id": "athlete_14507",
-"nom": "Tekk Choc",
-"drupal_id": 14507
 }
 ],
 "fils de ndene": [
@@ -31621,20 +31621,6 @@
 "id": "athlete_21704",
 "nom": "Thiaat Bou Walo",
 "drupal_id": 21704
-}
-],
-"tec chok": [
-{
-"id": "athlete_21706",
-"nom": "Tec Chok",
-"drupal_id": 21706
-}
-],
-"tecchok": [
-{
-"id": "athlete_21706",
-"nom": "Tec Chok",
-"drupal_id": 21706
 }
 ],
 "siteu bou rio": [
