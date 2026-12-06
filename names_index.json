@@ -7062,6 +7062,20 @@
 "drupal_id": 8169
 }
 ],
+"thiaat re": [
+{
+"id": "athlete_8172",
+"nom": "Thiaat Re",
+"drupal_id": 8172
+}
+],
+"thiaat rockenergie": [
+{
+"id": "athlete_8172",
+"nom": "Thiaat Re",
+"drupal_id": 8172
+}
+],
 "tyson guinguineo": [
 {
 "id": "athlete_8173",
@@ -10609,20 +10623,6 @@
 "drupal_id": 11612
 }
 ],
-"sa daou": [
-{
-"id": "athlete_11620",
-"nom": "Sa Daou",
-"drupal_id": 11620
-}
-],
-"sadaou": [
-{
-"id": "athlete_11620",
-"nom": "Sa Daou",
-"drupal_id": 11620
-}
-],
 "pokola balde": [
 {
 "id": "athlete_11634",
@@ -10663,20 +10663,6 @@
 "id": "athlete_11687",
 "nom": "Thiatou Médina",
 "drupal_id": 11687
-}
-],
-"thiatou foudaye": [
-{
-"id": "athlete_11698",
-"nom": "Thiatou Foudaye",
-"drupal_id": 11698
-}
-],
-"thiatoufoudaye": [
-{
-"id": "athlete_11698",
-"nom": "Thiatou Foudaye",
-"drupal_id": 11698
 }
 ],
 "repare bou nekh": [
@@ -10761,20 +10747,6 @@
 "id": "athlete_11757",
 "nom": "Baye Mandione 2",
 "drupal_id": 11757
-}
-],
-"lutteur coreen": [
-{
-"id": "athlete_11776",
-"nom": "Lutteur Coréen",
-"drupal_id": 11776
-}
-],
-"lutteurcoreen": [
-{
-"id": "athlete_11776",
-"nom": "Lutteur Coréen",
-"drupal_id": 11776
 }
 ],
 "ongue bou yoff": [
@@ -17651,20 +17623,6 @@
 "drupal_id": 14883
 }
 ],
-"lutteur nigerian": [
-{
-"id": "athlete_14891",
-"nom": "Lutteur Nigérian",
-"drupal_id": 14891
-}
-],
-"lutteurnigerian": [
-{
-"id": "athlete_14891",
-"nom": "Lutteur Nigérian",
-"drupal_id": 14891
-}
-],
 "lac rose 2": [
 {
 "id": "athlete_14894",
@@ -17931,20 +17889,6 @@
 "drupal_id": 15169
 }
 ],
-"lutteuse nigeriane": [
-{
-"id": "athlete_15177",
-"nom": "Lutteuse Nigériane",
-"drupal_id": 15177
-}
-],
-"lutteusenigeriane": [
-{
-"id": "athlete_15177",
-"nom": "Lutteuse Nigériane",
-"drupal_id": 15177
-}
-],
 "kis sopia": [
 {
 "id": "athlete_15180",
@@ -17957,20 +17901,6 @@
 "id": "athlete_15180",
 "nom": "Kis Sopia",
 "drupal_id": 15180
-}
-],
-"lutteur beninois": [
-{
-"id": "athlete_15181",
-"nom": "Lutteur Béninois",
-"drupal_id": 15181
-}
-],
-"lutteurbeninois": [
-{
-"id": "athlete_15181",
-"nom": "Lutteur Béninois",
-"drupal_id": 15181
 }
 ],
 "adversaire nigeriane": [
@@ -18048,20 +17978,6 @@
 "id": "athlete_15226",
 "nom": "Bony",
 "drupal_id": 15226
-}
-],
-"lutteur tchadien": [
-{
-"id": "athlete_15230",
-"nom": "Lutteur Tchadien",
-"drupal_id": 15230
-}
-],
-"lutteurtchadien": [
-{
-"id": "athlete_15230",
-"nom": "Lutteur Tchadien",
-"drupal_id": 15230
 }
 ],
 "omzo": [
@@ -18461,20 +18377,6 @@
 "id": "athlete_15428",
 "nom": "Opposante Nigériane",
 "drupal_id": 15428
-}
-],
-"lutteur nigeria": [
-{
-"id": "athlete_15437",
-"nom": "Lutteur Nigeria",
-"drupal_id": 15437
-}
-],
-"lutteurnigeria": [
-{
-"id": "athlete_15437",
-"nom": "Lutteur Nigeria",
-"drupal_id": 15437
 }
 ],
 "opponent": [
@@ -29999,20 +29901,6 @@
 "drupal_id": 21125
 }
 ],
-"diene kaire soumbedioune": [
-{
-"id": "athlete_21129",
-"nom": "Diène Kaïré/soumbédioune",
-"drupal_id": 21129
-}
-],
-"dienekairesoumbedioune": [
-{
-"id": "athlete_21129",
-"nom": "Diène Kaïré/soumbédioune",
-"drupal_id": 21129
-}
-],
 "melakh": [
 {
 "id": "athlete_21135",
@@ -33751,20 +33639,6 @@
 "drupal_id": 22360
 }
 ],
-"boy pikine": [
-{
-"id": "athlete_22367",
-"nom": "Boy Pikine",
-"drupal_id": 22367
-}
-],
-"boypikine": [
-{
-"id": "athlete_22367",
-"nom": "Boy Pikine",
-"drupal_id": 22367
-}
-],
 "canal": [
 {
 "id": "athlete_22370",
@@ -34190,6 +34064,76 @@
 "id": "athlete_22487",
 "nom": "Aziz Banana",
 "drupal_id": 22487
+}
+],
+"turbo": [
+{
+"id": "athlete_22492",
+"nom": "Turbo",
+"drupal_id": 22492
+}
+],
+"cheikh bari": [
+{
+"id": "athlete_22494",
+"nom": "Cheikh Bari",
+"drupal_id": 22494
+}
+],
+"cheikhbari": [
+{
+"id": "athlete_22494",
+"nom": "Cheikh Bari",
+"drupal_id": 22494
+}
+],
+"machine": [
+{
+"id": "athlete_22496",
+"nom": "Machine",
+"drupal_id": 22496
+}
+],
+"djiby mbote": [
+{
+"id": "athlete_22502",
+"nom": "Djiby Mboté",
+"drupal_id": 22502
+}
+],
+"djibymbote": [
+{
+"id": "athlete_22502",
+"nom": "Djiby Mboté",
+"drupal_id": 22502
+}
+],
+"djegui sirath": [
+{
+"id": "athlete_22504",
+"nom": "Djegui Sirath",
+"drupal_id": 22504
+}
+],
+"djeguisirath": [
+{
+"id": "athlete_22504",
+"nom": "Djegui Sirath",
+"drupal_id": 22504
+}
+],
+"ibou laye": [
+{
+"id": "athlete_22508",
+"nom": "Ibou Laye",
+"drupal_id": 22508
+}
+],
+"iboulaye": [
+{
+"id": "athlete_22508",
+"nom": "Ibou Laye",
+"drupal_id": 22508
 }
 ]
 }
