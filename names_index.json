@@ -8203,20 +8203,6 @@
 "drupal_id": 10331
 }
 ],
-"yile baba tarkinda": [
-{
-"id": "athlete_10333",
-"nom": "Yilé Baba Tarkinda",
-"drupal_id": 10333
-}
-],
-"yillebabatarkinda": [
-{
-"id": "athlete_10333",
-"nom": "Yilé Baba Tarkinda",
-"drupal_id": 10333
-}
-],
 "bip diop": [
 {
 "id": "athlete_10336",
@@ -23806,6 +23792,20 @@
 "drupal_id": 18492
 }
 ],
+"bebe diwane": [
+{
+"id": "athlete_18500",
+"nom": "Bébé Diwane",
+"drupal_id": 18500
+}
+],
+"bebediwane": [
+{
+"id": "athlete_18500",
+"nom": "Bébé Diwane",
+"drupal_id": 18500
+}
+],
 "ngounda": [
 {
 "id": "athlete_18523",
@@ -34012,13 +34012,6 @@
 "drupal_id": 22549
 }
 ],
-"zarko": [
-{
-"id": "athlete_22552",
-"nom": "Zarko",
-"drupal_id": 22552
-}
-],
 "pape niang": [
 {
 "id": "athlete_22555",
@@ -34521,6 +34514,20 @@
 "id": "athlete_22751",
 "nom": "Petit Zé",
 "drupal_id": 22751
+}
+],
+"ibrahima faye": [
+{
+"id": "athlete_22772",
+"nom": "Ibrahima Faye",
+"drupal_id": 22772
+}
+],
+"ibrahimafaye": [
+{
+"id": "athlete_22772",
+"nom": "Ibrahima Faye",
+"drupal_id": 22772
 }
 ]
 }
