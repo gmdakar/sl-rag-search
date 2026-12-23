@@ -5816,20 +5816,6 @@
 "drupal_id": 8028
 }
 ],
-"santang gningue": [
-{
-"id": "athlete_8029",
-"nom": "Santang Gningue",
-"drupal_id": 8029
-}
-],
-"santanggningue": [
-{
-"id": "athlete_8029",
-"nom": "Santang Gningue",
-"drupal_id": 8029
-}
-],
 "modou baye fall 2": [
 {
 "id": "athlete_8031",
@@ -21027,20 +21013,6 @@
 "drupal_id": 17396
 }
 ],
-"boubacar diallo": [
-{
-"id": "athlete_17400",
-"nom": "Boubacar Diallo",
-"drupal_id": 17400
-}
-],
-"boubacardiallo": [
-{
-"id": "athlete_17400",
-"nom": "Boubacar Diallo",
-"drupal_id": 17400
-}
-],
 "vieux dacia": [
 {
 "id": "athlete_17404",
@@ -25246,6 +25218,20 @@
 "id": "athlete_19273",
 "nom": "Ibou",
 "drupal_id": 19273
+}
+],
+"santang gning": [
+{
+"id": "athlete_19297",
+"nom": "Santang Gning",
+"drupal_id": 19297
+}
+],
+"santanggning": [
+{
+"id": "athlete_19297",
+"nom": "Santang Gning",
+"drupal_id": 19297
 }
 ],
 "eulde": [
@@ -33732,17 +33718,17 @@
 "drupal_id": 22463
 }
 ],
-"geant balla gaye": [
+"geant balla": [
 {
 "id": "athlete_22471",
-"nom": "Géant Balla Gaye",
+"nom": "Géant Balla",
 "drupal_id": 22471
 }
 ],
-"geantballagaye": [
+"geantballa": [
 {
 "id": "athlete_22471",
-"nom": "Géant Balla Gaye",
+"nom": "Géant Balla",
 "drupal_id": 22471
 }
 ],
@@ -34467,20 +34453,6 @@
 "drupal_id": 22729
 }
 ],
-"fils de amdy": [
-{
-"id": "athlete_22731",
-"nom": "Fils De Amdy",
-"drupal_id": 22731
-}
-],
-"filsdeamdy": [
-{
-"id": "athlete_22731",
-"nom": "Fils De Amdy",
-"drupal_id": 22731
-}
-],
 "thiatou pout": [
 {
 "id": "athlete_22733",
@@ -34528,6 +34500,216 @@
 "id": "athlete_22772",
 "nom": "Ibrahima Faye",
 "drupal_id": 22772
+}
+],
+"kriss kross": [
+{
+"id": "athlete_22783",
+"nom": "Kriss-kross",
+"drupal_id": 22783
+}
+],
+"krisskross": [
+{
+"id": "athlete_22783",
+"nom": "Kriss-kross",
+"drupal_id": 22783
+}
+],
+"alou badou": [
+{
+"id": "athlete_22785",
+"nom": "Alou Badou",
+"drupal_id": 22785
+}
+],
+"aloubadou": [
+{
+"id": "athlete_22785",
+"nom": "Alou Badou",
+"drupal_id": 22785
+}
+],
+"mass dit toubabou dior 2": [
+{
+"id": "athlete_22787",
+"nom": "Mass Dit Toubabou Dior 2",
+"drupal_id": 22787
+}
+],
+"massdittoubaboudior2": [
+{
+"id": "athlete_22787",
+"nom": "Mass Dit Toubabou Dior 2",
+"drupal_id": 22787
+}
+],
+"ma bou ndaw": [
+{
+"id": "athlete_22793",
+"nom": "Ma Bou Ndaw",
+"drupal_id": 22793
+}
+],
+"maboundaw": [
+{
+"id": "athlete_22793",
+"nom": "Ma Bou Ndaw",
+"drupal_id": 22793
+}
+],
+"zeule": [
+{
+"id": "athlete_22794",
+"nom": "Zeulé",
+"drupal_id": 22794
+}
+],
+"panthere": [
+{
+"id": "athlete_22796",
+"nom": "Panthère",
+"drupal_id": 22796
+}
+],
+"ameth fass": [
+{
+"id": "athlete_22798",
+"nom": "Ameth Fass",
+"drupal_id": 22798
+}
+],
+"amethfass": [
+{
+"id": "athlete_22798",
+"nom": "Ameth Fass",
+"drupal_id": 22798
+}
+],
+"bebe diene junior": [
+{
+"id": "athlete_22803",
+"nom": "Bébé Diène Junior",
+"drupal_id": 22803
+}
+],
+"bebedienejunior": [
+{
+"id": "athlete_22803",
+"nom": "Bébé Diène Junior",
+"drupal_id": 22803
+}
+],
+"thiatou azur": [
+{
+"id": "athlete_22804",
+"nom": "Thiatou Azur",
+"drupal_id": 22804
+}
+],
+"thiatouazur": [
+{
+"id": "athlete_22804",
+"nom": "Thiatou Azur",
+"drupal_id": 22804
+}
+],
+"ndiombe": [
+{
+"id": "athlete_22805",
+"nom": "Ndiombé",
+"drupal_id": 22805
+}
+],
+"ama bou bathie serass": [
+{
+"id": "athlete_22807",
+"nom": "Ama Bou Bathie Serass",
+"drupal_id": 22807
+}
+],
+"amaboubathieserass": [
+{
+"id": "athlete_22807",
+"nom": "Ama Bou Bathie Serass",
+"drupal_id": 22807
+}
+],
+"boy cap vert": [
+{
+"id": "athlete_22811",
+"nom": "Boy Cap Vert",
+"drupal_id": 22811
+}
+],
+"boycapvert": [
+{
+"id": "athlete_22811",
+"nom": "Boy Cap Vert",
+"drupal_id": 22811
+}
+],
+"fils de ndiouga": [
+{
+"id": "athlete_22813",
+"nom": "Fils De Ndiouga",
+"drupal_id": 22813
+}
+],
+"filsdendiouga": [
+{
+"id": "athlete_22813",
+"nom": "Fils De Ndiouga",
+"drupal_id": 22813
+}
+],
+"adversaire inconnu": [
+{
+"id": "athlete_22814",
+"nom": "Adversaire Inconnu",
+"drupal_id": 22814
+}
+],
+"adversaireinconnu": [
+{
+"id": "athlete_22814",
+"nom": "Adversaire Inconnu",
+"drupal_id": 22814
+}
+],
+"double diagle": [
+{
+"id": "athlete_22817",
+"nom": "Double Diaglé",
+"drupal_id": 22817
+}
+],
+"doublediagle": [
+{
+"id": "athlete_22817",
+"nom": "Double Diaglé",
+"drupal_id": 22817
+}
+],
+"niombe": [
+{
+"id": "athlete_22822",
+"nom": "Niombé",
+"drupal_id": 22822
+}
+],
+"djiby kor ramou": [
+{
+"id": "athlete_22825",
+"nom": "Djiby Kor Ramou",
+"drupal_id": 22825
+}
+],
+"djibykorramou": [
+{
+"id": "athlete_22825",
+"nom": "Djiby Kor Ramou",
+"drupal_id": 22825
 }
 ]
 }
